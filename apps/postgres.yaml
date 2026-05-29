@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: postgres
+  namespace: kong
+spec:
+  ports:
+    - port: 5432
+  clusterIP: None
+---
+apiVersion: v1
+kind: Endpoints
+metadata:
+  name: postgres
+  namespace: kong
+subsets:
+  - addresses:
+      - ip: 10.0.0.10
+    ports:
+      - port: 5432

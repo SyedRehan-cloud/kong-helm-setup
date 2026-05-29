@@ -1,0 +1,18 @@
+image:
+  repository: kong
+  tag: "3.9.0"
+
+env:
+  database: postgres
+  pg_host: postgres.kong.svc.cluster.local
+  pg_user: kong
+  pg_password: kong
+  pg_database: kong
+
+proxy:
+  enabled: true
+  type: LoadBalancer
+
+admin:
+  enabled: true
+  type: ClusterIP

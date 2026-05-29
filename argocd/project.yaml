@@ -1,0 +1,16 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: kong-platform
+  namespace: argocd
+spec:
+  description: Kong GitOps Platform
+
+  sourceRepos:
+    - '*'
+
+  destinations:
+    - namespace: kong
+      server: https://kubernetes.default.svc
+    - namespace: monitoring
+      server: https://kubernetes.default.svc

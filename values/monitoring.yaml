@@ -1,0 +1,8 @@
+grafana:
+  adminPassword: admin123
+
+prometheus:
+  enabled: true
+
+alertmanager:
+  enabled: true

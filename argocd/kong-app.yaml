@@ -1,0 +1,24 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: kong
+  namespace: argocd
+spec:
+  project: kong-platform
+
+  source:
+    repoURL: https://charts.konghq.com
+    chart: kong
+    targetRevision: 2.39.0
+    helm:
+      valueFiles:
+        - ../../values/kong.yaml
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: kong
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
