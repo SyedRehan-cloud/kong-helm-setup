@@ -1,0 +1,12 @@
+_format_version: "3.0"
+
+services:
+  - name: employee-service
+    url: http://abc.com
+    routes:
+      - name: employee-route
+        hosts:
+          - jkl.com
+        paths:
+          - /employee
+        strip_path: true
