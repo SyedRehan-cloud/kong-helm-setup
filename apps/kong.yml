@@ -1,0 +1,32 @@
+_format_version: "3.0"
+
+services:
+  - name: employee-service
+    url: http://abc.com
+    routes:
+      - name: employee-route
+        hosts:
+          - jkl.com
+        paths:
+          - /employee
+        strip_path: true
+
+  - name: salary-service
+    url: http://def.com
+    routes:
+      - name: salary-route
+        hosts:
+          - jkl.com
+        paths:
+          - /salary
+        strip_path: true
+
+  - name: attendance-service
+    url: http://ghi.com
+    routes:
+      - name: attendance-route
+        hosts:
+          - jkl.com
+        paths:
+          - /attendance
+        strip_path: true
