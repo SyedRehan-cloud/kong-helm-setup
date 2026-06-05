@@ -1,12 +1,9 @@
-_format_version: "3.0"
-
-services:
-  - name: employee-service
-    url: http://abc.com
-    routes:
-      - name: employee-route
-        hosts:
-          - jkl.com
-        paths:
-          - /employee
-        strip_path: true
+service_name: employee-service
+host: abc.com
+port: 80
+base_path: /employee
+sample_endpoints:
+  - GET /employee/list
+  - GET /employee/{id}
+  - POST /employee/create
+  - PUT /employee/update/{id}
