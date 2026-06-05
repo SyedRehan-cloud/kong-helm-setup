@@ -1,0 +1,12 @@
+_format_version: "3.0"
+
+services:
+  - name: attendance-service
+    url: http://ghi.com
+    routes:
+      - name: attendance-route
+        hosts:
+          - jkl.com
+        paths:
+          - /attendance
+        strip_path: true
