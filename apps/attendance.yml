@@ -1,12 +1,9 @@
-_format_version: "3.0"
-
-services:
-  - name: attendance-service
-    url: http://ghi.com
-    routes:
-      - name: attendance-route
-        hosts:
-          - jkl.com
-        paths:
-          - /attendance
-        strip_path: true
+service_name: attendance-service
+host: ghi.com
+port: 80
+base_path: /attendance
+sample_endpoints:
+  - GET /attendance/list
+  - GET /attendance/{employeeId}
+  - POST /attendance/mark
+  - GET /attendance/report
