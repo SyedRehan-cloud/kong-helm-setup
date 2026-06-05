@@ -1,12 +1,9 @@
-_format_version: "3.0"
-
-services:
-  - name: salary-service
-    url: http://def.com
-    routes:
-      - name: salary-route
-        hosts:
-          - jkl.com
-        paths:
-          - /salary
-        strip_path: true
+service_name: salary-service
+host: def.com
+port: 80
+base_path: /salary
+sample_endpoints:
+  - GET /salary/list
+  - GET /salary/{employeeId}
+  - POST /salary/process
+  - GET /salary/report
