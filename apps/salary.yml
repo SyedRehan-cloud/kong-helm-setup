@@ -1,0 +1,12 @@
+_format_version: "3.0"
+
+services:
+  - name: salary-service
+    url: http://def.com
+    routes:
+      - name: salary-route
+        hosts:
+          - jkl.com
+        paths:
+          - /salary
+        strip_path: true
